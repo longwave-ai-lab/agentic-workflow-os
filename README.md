@@ -1,19 +1,26 @@
-# Agentic Workflow OS (`agentic-workflow-os`)
+# Agentic Workflow OS
 
-![Agentic Workflow OS - Deterministic Context-Pruning, Subagent Sandboxes & Anti-Reward-Hacking Harness](assets/banner.png)
+Deterministic context-pruning rules, subagent staging sandboxes, anti-reward-hacking stop-gates, and SHA-256 PreToolUse locks for Claude Code, Cursor, and Google Antigravity.
 
-> **Deterministic Context-Pruning (`/boost`), Subagent Staging Sandboxes (`/teamwork-preview`), Anti-Reward-Hacking Stop-Gates (`/goal`), & Immutable SHA-256 Harness Locks (`PreToolUse`) for Production AI Coding Agents.**  
-> Built by **Longwave AI Lab** for **Claude Code (`CLAUDE.md` / `SKILL.md`)**, **Cursor IDE (`.cursor/rules/*.mdc`)**, **Google Antigravity (`GEMINI.md`)**, and **ChatGPT Projects**.
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4B5563.svg)](LICENSE)
 [![SkillsDirectory Grade A (100/100)](https://www.skillsdirectory.com/api/skills/longwave-ai-lab-boost-context-bloat-optimizer/badge)](https://www.skillsdirectory.com/skills/longwave-ai-lab-boost-context-bloat-optimizer)
-[![Verification Gates: 211/211 PASS](https://img.shields.io/badge/Verification_Gates-211%2F211_PASS-success.svg)](docs/03-deterministic-goal-gates-and-anti-reward-hacking-hooks.md)
-[![Mutation Suite: 36/36 Caught](https://img.shields.io/badge/Adversarial_Mutations-36%2F36_Caught-critical.svg)](docs/03-deterministic-goal-gates-and-anti-reward-hacking-hooks.md)
-[![Platforms: Claude Code | Cursor | Antigravity](https://img.shields.io/badge/Platforms-Claude_Code_%7C_Cursor_%7C_Antigravity-purple.svg)](QUICKSTART-30S.md)
+[![Verification Gates: 211/211 PASS](https://img.shields.io/badge/Verification_Gates-211%2F211_PASS-374151.svg)](docs/03-deterministic-goal-gates-and-anti-reward-hacking-hooks.md)
 
-[**⚡ 30-Second Quickstart**](#-30-second-installation--quickstart) | [**🧪 30-Second Acid Test**](#-the-30-second-acid-test) | [**🔬 Before vs. After Teardowns**](#-3-concrete-before-vs-after-workflow-teardowns) | [**📦 Free vs. Pro ($19)**](#-whats-inside-starter-free-pack-0-vs-pro-4-module-bundle-19) | [**🇻🇳 Tiếng Việt**](#-tài-liệu-kiến-trúc-tiếng-việt-toàn-diện-native-vietnamese-edition)
+```bash
+npx --yes github:longwave-ai-lab/agentic-workflow-os init .
+npx --yes github:longwave-ai-lab/agentic-workflow-os --check
+node scripts/lint_boost_context_optimizer.mjs
+```
+
+```text
+[RULE-BOOST-CONTEXT-OPTIMIZER PASSED] Context budget & lazy-loading invariants verified.
+```
+
+[Quickstart](#-30-second-installation--quickstart) | [Acid Test](#-the-30-second-acid-test) | [Teardowns](#-3-concrete-before-vs-after-workflow-teardowns) | [Free vs. Pro](#-whats-inside-starter-free-pack-0-vs-pro-4-module-bundle-19) | [Tiếng Việt](#-tài-liệu-kiến-trúc-tiếng-việt-toàn-diện-native-vietnamese-edition)
 
 ---
+
+![Agentic Workflow OS - Deterministic Context-Pruning, Subagent Sandboxes & Anti-Reward-Hacking Harness](assets/banner.png)
 
 ### 🧪 The 30-Second Acid Test
 
